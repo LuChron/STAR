@@ -32,8 +32,6 @@
 #show figure.caption: set text(size: 9.5pt)
 #show raw: set text(size: 9pt)
 
-#exp-info-chart(course: course, teacher: none, exp-name: exp-name, ymd: ymd, team: team)
-
 = 一、实验目的和要求
 
 毫米波通信包可携带信道估计信息。用这些观测测量动作产生的微多普勒（μD）时，间歇的业务流量会在信道冲激响应（CIR）时间轴留下空洞。额外发送训练字段能补充感知观测，也会占用通信资源。STAR [1] 将一次迭代硬阈值更新与跨窗口注意力结合，从不完整的 CIR 重建 μD，再将谱图交给活动分类器。
