@@ -1,0 +1,6 @@
+{
+  "tracks": 171,
+  "checkpoint": "results/full-zenodo/STAR_final.pt",
+  "classifier": "results/full-zenodo/cnn-registered.pt",
+  "pretrained_zero_shot": true
+}

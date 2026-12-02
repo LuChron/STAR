@@ -1,0 +1,12 @@
+model,parameter_storage,effective_parameters,effective_fp32_bytes
+Ablation_1Window,24640,24640,98560
+Ablation_3Windows,24640,24640,98560
+Ablation_9Windows,24640,24640,98560
+Ablation_LearnS,41024,41024,164096
+Ablation_NoAtt,24640,16384,65536
+Ablation_OnlyAdd,24640,20544,82176
+Ablation_OnlyMult,24640,20480,81920
+DUST,32769,32769,131076
+DUST_V2,32769,32769,131076
+STAR_burst16,24640,24640,98560
+STAR_final,24640,24640,98560

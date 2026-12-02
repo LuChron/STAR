@@ -1,0 +1,51 @@
+{
+  "config": {
+    "MODEL_NAME": "Ablation_1Window",
+    "MODEL_TYPE": "LIHT",
+    "N_PAST_WINDOWS": 1,
+    "LEARN_LIHT_S": false,
+    "USE_ATTENTION": true,
+    "ONLY_ADD": false,
+    "ONLY_MULT": false,
+    "LIHT_OMEGA": 10,
+    "ADAM_LR": 0.0002,
+    "L_IHT_WEIGHT": 0.1,
+    "L_MD_WEIGHT": 0.9
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.539734838020262,
+      "validation_rmse": 0.10185537487268448,
+      "seconds": 110.50050616999943
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.332016318220138,
+      "validation_rmse": 0.1006048247218132,
+      "seconds": 110.77513679800177
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3166500400521353,
+      "validation_rmse": 0.09910468012094498,
+      "seconds": 111.03979842600165
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.3090189822811193,
+      "validation_rmse": 0.09923043847084045,
+      "seconds": 111.53959732300063
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.3122732942522817,
+      "validation_rmse": 0.09999077022075653,
+      "seconds": 111.45128574800037
+    }
+  ],
+  "weight_selection": "final epoch",
+  "stored_trainable_parameters": 24640,
+  "burst_augmented": false,
+  "cuda_graph_optimizer": true
+}

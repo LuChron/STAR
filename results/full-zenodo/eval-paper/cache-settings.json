@@ -1,0 +1,18 @@
+{
+  "models": [
+    "Ablation_1Window",
+    "Ablation_3Windows",
+    "Ablation_9Windows",
+    "Ablation_LearnS",
+    "Ablation_NoAtt",
+    "Ablation_OnlyAdd",
+    "Ablation_OnlyMult",
+    "DUST",
+    "DUST_V2",
+    "STAR_burst16",
+    "STAR_final"
+  ],
+  "seed": 0,
+  "mode": "paper",
+  "implementation": 2
+}

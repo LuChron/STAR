@@ -1,0 +1,5 @@
+{
+  "training_crops": 2936,
+  "epochs": 200,
+  "trainable_parameters": 33092
+}

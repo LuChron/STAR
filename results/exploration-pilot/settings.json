@@ -1,0 +1,10 @@
+{
+  "seed": 0,
+  "star_epochs": 5,
+  "cnn_epochs": 30,
+  "release_cnn": true,
+  "cuda_graphs": true,
+  "upstream": "STAR",
+  "torch": "2.7.1+cu126",
+  "device": "cuda"
+}

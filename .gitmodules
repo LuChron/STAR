@@ -1,0 +1,3 @@
+[submodule "vendor/STAR"]
+	path = vendor/STAR
+	url = https://github.com/rmazzier/STAR.git

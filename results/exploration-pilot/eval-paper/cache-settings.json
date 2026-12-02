@@ -1,0 +1,10 @@
+{
+  "models": [
+    "DUST",
+    "DUST_V2",
+    "STAR_final"
+  ],
+  "seed": 0,
+  "mode": "paper",
+  "implementation": 2
+}

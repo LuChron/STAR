@@ -1,0 +1,8 @@
+method,micro_f1_threshold,threshold_met,missing_grid_choice,micro_f1,cir_samples_per_window,nominal_symbols_per_packet,extra_trn_symbols,approximate_symbol_overhead_pct
+STAR_final,0.75,True,0.5,0.84,32,27904,24576,8.094435075885329
+IHT,0.75,True,0.75,0.96,16,27904,12288,4.21792618629174
+IHT 1 iter,0.75,True,0.75,1.0,16,27904,12288,4.21792618629174
+DUST,0.75,True,0.1,0.76,58,27904,44544,13.765822784810126
+DUST_V2,0.75,True,0.1,0.84,58,27904,44544,13.765822784810126
+OMP,0.75,False,,,,27904,,
+LASSO,0.75,True,0.75,0.84,16,27904,12288,4.21792618629174

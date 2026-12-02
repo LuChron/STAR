@@ -1,0 +1,68 @@
+{
+  "paper": "Mazzieri, Pegoraro and Rossi",
+  "arxiv": "https://arxiv.org/abs/2306.14233v2",
+  "source": "https://arxiv.org/src/2306.14233v2",
+  "doi": "https://doi.org/10.1109/JSTSP.2024.3408041",
+  "figures": [
+    {
+      "figure": 1,
+      "source_member": "figures/STAR_Cover_diagram_rev1.pdf",
+      "local_pdf": "fig01-processing-chain.pdf",
+      "sha256": "7b2a5201afd940309b1e59886539e0bec4ffa8092d45aec2dd6accfdb9fdf2d3"
+    },
+    {
+      "figure": 2,
+      "source_member": "figures/Model_Diagram.pdf",
+      "local_pdf": "fig02-architecture.pdf",
+      "sha256": "049d7eb8730f317bfd43dfba2c4d59748cfb39c598507166af1fd13993e41a68"
+    },
+    {
+      "figure": 3,
+      "source_member": "figures/STAR_data_pipeline.pdf",
+      "local_pdf": "fig03-sliding-windows.pdf",
+      "sha256": "22695ec72ebf3c24f0a03bc1277a56491d3a2c006b7b7b4749e2e9965d6ecd0d"
+    },
+    {
+      "figure": 4,
+      "source_member": "figures/plot_RMSE_boxplot_rev1.pdf",
+      "local_pdf": "fig04-paper-rmse.pdf",
+      "sha256": "50d034430e523abb8e638c2ca9a57cdc9bc4332e3fad3b7b54316c9c10b47b0d"
+    },
+    {
+      "figure": 5,
+      "source_member": "figures/plot_SSIM_rev1.pdf",
+      "local_pdf": "fig05-paper-ssim.pdf",
+      "sha256": "b480d6b0c6f0315f2e9d4dae5499e680b6403fb215db7cba2985ab9abcb2d52f"
+    },
+    {
+      "figure": 6,
+      "source_member": "figures/plot_mDs_walking_rev1.pdf",
+      "local_pdf": "fig06-paper-walking.pdf",
+      "sha256": "8e4f16c1afe298cf38f0cd217afcd8a2d08aa5442a1ad693254f7b3ce8daf4f8"
+    },
+    {
+      "figure": 7,
+      "source_member": "figures/plot_F1_Micro_rev1.pdf",
+      "local_pdf": "fig07-paper-micro-f1.pdf",
+      "sha256": "52d839e93d88baa393a619012ae91bfea038e2127740c66eaf042225cafc5d43"
+    },
+    {
+      "figure": 8,
+      "source_member": "figures/plot_class_F1_0.9_rev1.pdf",
+      "local_pdf": "fig08-paper-class-f1.pdf",
+      "sha256": "92955f32d4c4a5eb4153045fa3eb0be73ce1f2628280299a3e52ff67efa7a97d"
+    },
+    {
+      "figure": 9,
+      "source_member": "figures/plot_mDs_hands_rev1.pdf",
+      "local_pdf": "fig09-paper-hands.pdf",
+      "sha256": "a233e81e8fe984bd7e6b40a68254899617769659a30e503b66527f02df5ab296"
+    },
+    {
+      "figure": 10,
+      "source_member": "figures/oh.pdf",
+      "local_pdf": "fig10-paper-overhead.pdf",
+      "sha256": "d5f6e0e153b74f69f91f81384274665559b59ce9fc1f8e014c96ec9ae2a812d9"
+    }
+  ]
+}

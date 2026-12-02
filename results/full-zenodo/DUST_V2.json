@@ -1,0 +1,51 @@
+{
+  "config": {
+    "MODEL_NAME": "DUST_V2",
+    "MODEL_TYPE": "DUST_V2",
+    "N_PAST_WINDOWS": 6,
+    "LEARN_LIHT_S": false,
+    "USE_ATTENTION": true,
+    "ONLY_ADD": false,
+    "ONLY_MULT": false,
+    "LIHT_OMEGA": 10,
+    "ADAM_LR": 0.0002,
+    "L_IHT_WEIGHT": 0.1,
+    "L_MD_WEIGHT": 0.9
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8256054030858146,
+      "validation_rmse": 0.12325645238161087,
+      "seconds": 133.67172827499962
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3053486319403353,
+      "validation_rmse": 0.12599825859069824,
+      "seconds": 131.68435842500185
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2907521706069869,
+      "validation_rmse": 0.12371896207332611,
+      "seconds": 130.59301414699803
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2879309139856272,
+      "validation_rmse": 0.12361912429332733,
+      "seconds": 130.7732170849995
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2939104488480875,
+      "validation_rmse": 0.12393759191036224,
+      "seconds": 132.1933895080001
+    }
+  ],
+  "weight_selection": "final epoch",
+  "stored_trainable_parameters": 32769,
+  "burst_augmented": false,
+  "cuda_graph_optimizer": true
+}

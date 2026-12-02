@@ -1,0 +1,7 @@
+{
+  "mode": "exploration",
+  "example": "PERSON4/HANDS_4_10.mat",
+  "aggregate_records": 72,
+  "crop_metric_records": 146,
+  "evaluated_test_sequences": 20
+}

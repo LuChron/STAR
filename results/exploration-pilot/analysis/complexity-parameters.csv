@@ -1,0 +1,5 @@
+model,parameter_storage,effective_parameters,effective_fp32_bytes
+DUST,32769,32769,131076
+DUST_V2,32769,32769,131076
+STAR_burst16,24640,24640,98560
+STAR_final,24640,24640,98560

@@ -1,0 +1,40 @@
+# Local Python environments and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+node_modules/
+.DS_Store
+.~lock.*
+~$*
+
+# Raw data, features, download scratch files and weights
+/data/*
+!/data/disc-zenodo/
+/data/disc-zenodo/*
+!/data/disc-zenodo/archive-index.bin
+!/data/disc-zenodo/archive-inventory.csv
+*.mat
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.part
+*.tmp
+
+# Keep only the checked-in experiment snapshots and compact records
+/runs/
+/logs/
+/results/*
+!/results/full-zenodo/
+!/results/cross-room-full/
+!/results/exploration-pilot/
+crop-predictions.csv
+
+# Full paper copies live locally; citations and sourced figures are tracked
+/references/STAR-IEEE.pdf
+/references/STAR-arXiv-v2.pdf

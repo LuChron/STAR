@@ -1,0 +1,9 @@
+{
+  "models": [
+    "STAR_burst16",
+    "STAR_final"
+  ],
+  "seed": 0,
+  "mode": "exploration",
+  "implementation": 2
+}

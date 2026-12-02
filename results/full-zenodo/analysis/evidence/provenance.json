@@ -1,0 +1,96 @@
+{
+  "ablation": {
+    "source": "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/eval-paper/metrics.csv",
+    "uncertainty": "standard error across test sequences",
+    "nominal_missing": 0.9,
+    "models": [
+      "STAR_final",
+      "Ablation_1Window",
+      "Ablation_3Windows",
+      "Ablation_9Windows",
+      "Ablation_NoAtt",
+      "Ablation_LearnS",
+      "Ablation_OnlyAdd",
+      "Ablation_OnlyMult"
+    ],
+    "scope": "Full DISC release"
+  },
+  "spectra": {
+    "source": [
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/data/disc-zenodo/features-64-32/PERSON1/HANDS_1_10.npz",
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/eval-paper/seq-HANDS_1_10.npz",
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/eval-paper/summary.json"
+    ],
+    "sequence": "PERSON1/HANDS_1_10.mat",
+    "selection": "Evaluator's first test sequence with HANDS label",
+    "nominal_missing": 0.9,
+    "realized_missing": 0.901268115942029,
+    "seed": 0,
+    "sample_interval_s": 0.00027,
+    "window_shift_samples": 32,
+    "color_limits": [
+      0,
+      1
+    ],
+    "scope": "Full DISC release"
+  },
+  "cross_room": {
+    "source": [
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/cross-room-full/metrics.csv",
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/cross-room-full/f1.csv"
+    ],
+    "uncertainty": "standard error over trial means",
+    "scope": "Full DISC release"
+  },
+  "strata": {
+    "source": [
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/split.json",
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/eval-exploration"
+    ],
+    "table": "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/analysis/evidence/observation-strata.csv",
+    "nominal_missing": 0.9,
+    "block": 16,
+    "seeds": [
+      17,
+      52,
+      83
+    ],
+    "estimator": "mean window-wise paired RMSE change per sequence, first averaged within each mask seed",
+    "scope": "Full DISC release"
+  },
+  "gap_history": {
+    "source": [
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/split.json",
+      "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/eval-exploration"
+    ],
+    "table": "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/analysis/evidence/gap-history.csv",
+    "scope": "Full DISC release",
+    "baseline": "Per-Doppler-bin arithmetic mean of Full-IHT reference windows in training only",
+    "history_windows": 6,
+    "nominal_missing": 0.9,
+    "block": 16,
+    "seeds": [
+      17,
+      52,
+      83
+    ],
+    "empty_history_max_spectral_deviation": {
+      "STAR_final": 0.0,
+      "STAR_burst16": 0.0
+    }
+  },
+  "gap_prior": {
+    "table": "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/analysis/evidence/gap-prior-summary.csv",
+    "classifier": "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/cnn-registered.pt",
+    "source": "/media/zhao/Data1/task/major_course/CN/final_project/STAR/results/full-zenodo/eval-exploration",
+    "nominal_missing": 0.9,
+    "block": 16,
+    "seeds": [
+      17,
+      52,
+      83
+    ],
+    "history_windows": 6,
+    "trigger": "zero observations in the current and all preceding history windows"
+  }
+}

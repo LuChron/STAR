@@ -1,0 +1,50 @@
+{
+  "config": {
+    "MODEL_NAME": "STAR_final",
+    "MODEL_TYPE": "LIHT",
+    "N_PAST_WINDOWS": 6,
+    "LEARN_LIHT_S": false,
+    "USE_ATTENTION": true,
+    "ONLY_ADD": false,
+    "ONLY_MULT": false,
+    "LIHT_OMEGA": 10,
+    "ADAM_LR": 0.0002,
+    "L_IHT_WEIGHT": 0.1,
+    "L_MD_WEIGHT": 0.9
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.1004053480295384,
+      "validation_rmse": 0.10068497806787491,
+      "seconds": 16.625737585000024
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5633047155073814,
+      "validation_rmse": 0.09317732602357864,
+      "seconds": 15.084757516000536
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2676695709598294,
+      "validation_rmse": 0.08858838677406311,
+      "seconds": 13.923971327999425
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1288182763766115,
+      "validation_rmse": 0.08556723594665527,
+      "seconds": 11.20622966800056
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.1082499338436667,
+      "validation_rmse": 0.08514353632926941,
+      "seconds": 11.433825072999753
+    }
+  ],
+  "weight_selection": "final epoch",
+  "stored_trainable_parameters": 24640,
+  "burst_augmented": false
+}

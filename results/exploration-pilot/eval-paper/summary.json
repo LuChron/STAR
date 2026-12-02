@@ -1,0 +1,7 @@
+{
+  "mode": "paper",
+  "example": "PERSON4/HANDS_4_10.mat",
+  "aggregate_records": 35,
+  "crop_metric_records": 72,
+  "evaluated_test_sequences": 20
+}

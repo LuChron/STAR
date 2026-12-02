@@ -1,0 +1,50 @@
+{
+  "config": {
+    "MODEL_NAME": "DUST_V2",
+    "MODEL_TYPE": "DUST_V2",
+    "N_PAST_WINDOWS": 6,
+    "LEARN_LIHT_S": false,
+    "USE_ATTENTION": true,
+    "ONLY_ADD": false,
+    "ONLY_MULT": false,
+    "LIHT_OMEGA": 10,
+    "ADAM_LR": 0.0002,
+    "L_IHT_WEIGHT": 0.1,
+    "L_MD_WEIGHT": 0.9
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.434607130945034,
+      "validation_rmse": 0.12413555383682251,
+      "seconds": 16.62000129700027
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.057124364430819,
+      "validation_rmse": 0.1255733072757721,
+      "seconds": 13.398045103000186
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.749708302449346,
+      "validation_rmse": 0.12633346021175385,
+      "seconds": 13.73801367499982
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.5217653259837656,
+      "validation_rmse": 0.12662310898303986,
+      "seconds": 13.576426800999798
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.3988136971108465,
+      "validation_rmse": 0.1252594143152237,
+      "seconds": 13.600771252999948
+    }
+  ],
+  "weight_selection": "final epoch",
+  "stored_trainable_parameters": 32769,
+  "burst_augmented": false
+}
