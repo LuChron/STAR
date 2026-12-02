@@ -16,6 +16,7 @@
   student-count: 1,
   leader: none,
   students: none,
+  team: none,
 ) = {
   set text(font: serif, top-edge: 0.65em)
   set page(
@@ -53,7 +54,11 @@
     if proj-name != none {
       zju-cover-grid([项目名称：], proj-name)
     }
-    if student-count == 1 {
+    if team != none {
+      for (index, member) in team.enumerate() {
+        zju-cover-grid([成 员 #numbering("一", index + 1)：], [#member.name　#member.at("student-id")])
+      }
+    } else if student-count == 1 {
       zju-cover-grid([姓　　名：], miname)
       zju-cover-grid([学　　号：], student-id)
     } else if student-count == 2 {
@@ -63,12 +68,14 @@
       zju-cover-grid([组　　长：], leader)
       zju-cover-grid([成　　员：], students)
     }
-    zju-cover-grid([学　　院：], school)
-    zju-cover-grid([专　　业：], major)
+    if team == none {
+      zju-cover-grid([学　　院：], school)
+      zju-cover-grid([专　　业：], major)
+    }
     if proj-name == none {
       zju-cover-grid([课程名称：], course)
     }
-    zju-cover-grid([指导老师：], teacher)
+    if teacher != none { zju-cover-grid([指导老师：], teacher) }
 
     v(39pt)
     set text(size: 12pt)

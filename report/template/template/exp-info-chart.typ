@@ -16,6 +16,7 @@
   classmate-count: 0,
   classmates: none,
   ymd: "today",
+  team: none,
 ) = {
   v(-0.6cm)
   set text(font: sans)
@@ -31,15 +32,29 @@
     v(-0.1cm)
   }
 
-  grid(
-    align: center + horizon,
-    columns: (1fr, 1fr),
-    column-gutter: 5pt,
-    box-2grid("课程名称：", course), box-2grid("指导老师：", teacher),
-  )
+  if teacher == none {
+    box-2grid("课程名称：", course)
+  } else {
+    grid(
+      align: center + horizon,
+      columns: (1fr, 1fr),
+      column-gutter: 5pt,
+      box-2grid("课程名称：", course), box-2grid("指导老师：", teacher),
+    )
+  }
   box-2grid("实验名称：", exp-name)
 
-  if student-count != 1 {
+  if team != none {
+    for (index, member) in team.enumerate() {
+      grid(
+        align: center + horizon,
+        columns: (1fr, 1fr),
+        column-gutter: 5pt,
+        box-2grid([成员 #numbering("一", index + 1)：], member.name),
+        box-2grid("学　　号：", member.at("student-id")),
+      )
+    }
+  } else if student-count != 1 {
     if is-student-titled {
       let n = 1
       while n <= student-count {

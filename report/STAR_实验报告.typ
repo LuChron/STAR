@@ -4,10 +4,10 @@
 
 #let ymd = "2026-12-02"
 #let course = [计算机网络]
-#let teacher = sys.inputs.at("teacher", default: "待填写")
 #let exp-name = [STAR 论文复现与毫米波感知探索]
 #let exp-name-short = [STAR 课程实验]
-#let teammates = sys.inputs.at("teammates", default: "待填写")
+#let team = json("team.json")
+#set document(author: team.map(member => member.name))
 #let shot(name, caption, width: 100%) = figure(
   image("assets/" + name + ".png", width: width),
   caption: caption,
@@ -22,7 +22,7 @@
   )
 }
 
-#zju-cover(course: course, proj-name: exp-name, teacher: teacher, ymd: ymd)
+#zju-cover(course: course, proj-name: exp-name, teacher: none, ymd: ymd, team: team)
 #show: RP.with(course: course, proj-name: exp-name-short)
 
 #set heading(numbering: none)
@@ -32,8 +32,7 @@
 #show figure.caption: set text(size: 9.5pt)
 #show raw: set text(size: 9pt)
 
-#exp-info-chart(course: course, teacher: teacher, exp-name: exp-name, ymd: ymd)
-#text(10pt)[同组成员　#teammates]
+#exp-info-chart(course: course, teacher: none, exp-name: exp-name, ymd: ymd, team: team)
 
 = 一、实验目的和要求
 

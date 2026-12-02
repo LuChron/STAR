@@ -13,7 +13,7 @@
 | 探索性实验 | [点状与块状缺失](results/full-zenodo/analysis/paired-robustness.pdf) · [空窗口分层](results/full-zenodo/analysis/evidence/gap-history.pdf) · [回退结果](results/full-zenodo/analysis/evidence/gap-prior-summary.csv) · [受试者留出试跑](results/exploration-pilot/实验记录.md) |
 | 复现材料 | [训练与分析代码](src/) · [公开包数据清单](data/disc-zenodo/archive-inventory.csv) · [正式划分](results/full-zenodo/split.json) · [论文图源](references/paper-figures/sources.json) |
 
-报告沿用浙江大学实验报告模板，指导老师与同组成员可通过 Typst 编译参数填写。
+小组成员为赵泊雄、文梓毓、何奕筱。报告沿用浙江大学实验报告模板，报告和 PPT 的名单来自同一份[组员数据](report/team.json)。
 
 ## 主要发现
 
@@ -53,7 +53,7 @@ npm install --no-save --no-package-lock pptxgenjs
 node slides/build-star-slides.cjs
 ```
 
-为报告添加元数据时，可在 `typst compile` 命令中加 `--input teacher=姓名` 和 `--input teammates=成员列表`。项目内生成的 PDF 和 PPTX 已可直接打开。
+项目内生成的 PDF 和 PPTX 已可直接打开。
 
 ## 来源
 

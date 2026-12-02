@@ -4,6 +4,8 @@ const fs = require('node:fs');
 
 const root = path.resolve(process.argv[2] || path.join(__dirname, '..'));
 const out = path.resolve(process.argv[3] || path.join(__dirname, 'STAR_研究复现与探索.pptx'));
+const team = JSON.parse(fs.readFileSync(path.join(root, 'report', 'team.json'), 'utf8'));
+const memberNames = team.map(member => member.name);
 const paper = name => path.join(root, 'references', 'paper-figures', name + '.png');
 const analysis = name => path.join(root, 'results', 'full-zenodo', 'analysis', name + '.png');
 
@@ -11,6 +13,7 @@ const pptx = new pptxgen();
 pptx.layout = 'LAYOUT_WIDE';
 pptx.lang = 'zh-CN';
 pptx.title = 'STAR 论文复现与毫米波感知探索';
+pptx.author = memberNames.join('、');
 pptx.subject = '计算机网络课程研究复现';
 pptx.theme = {
   headFontFace: 'Noto Sans CJK SC',
@@ -37,7 +40,10 @@ function visual(s, file, x, y, w, h) {
   const ratio = bytes.readUInt32BE(16) / bytes.readUInt32BE(20);
   const width = Math.min(w, h * ratio);
   const height = width / ratio;
-  s.addImage({ path: file, x: x + (w - width) / 2, y: y + (h - height) / 2, w: width, h: height });
+  s.addImage({
+    path: file, altText: path.basename(file, '.png'),
+    x: x + (w - width) / 2, y: y + (h - height) / 2, w: width, h: height,
+  });
 }
 function base(section, title, sub, source) {
   const s = pptx.addSlide();
@@ -92,6 +98,8 @@ function table(s, matrix, x, y, widths, height, emphasis = []) {
   rule(s, .85, 12.46, 4.00, '6C8CAB', .75);
   label(s, 'Attention-Refined Unrolling for Sparse Sequential\nMicro-Doppler Reconstruction', .85, 4.39, 11.50, 1.03,
     { fontSize: 20, color: 'C2D6E7' });
+  label(s, memberNames.join('　'), .85, 5.62, 11.3, .45,
+    { fontSize: 17, color: 'FFFFFF', bold: true });
   label(s, 'Mazzieri、Pegoraro 与 Rossi　IEEE JSTSP 2024', .85, 6.47, 11.3, .34,
     { fontSize: 13, color: C.light });
   notes(s, '约 25 秒。本报告先说明为何尽量复用通信包中的 CIR，再展示公开 DISC 全量复现。后半段讨论跨房间和突发丢包。全程约 15 分钟，含约 2 分钟的缓存谱图演示。');
